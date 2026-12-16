@@ -1,31 +1,28 @@
-# Hi 👋 I'm Maithili Raut
+# Hi, I'm Maithili Raut 👋
 
 🎓 Computer Science & Engineering Student
 
-💻 Interested in Software Development, AI/ML and Web Development
+💻 Aspiring MERN Stack & Full Stack Developer
 
-### 🛠️ Technical Skills
+### Technical Skills
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Backend:** Node.js, Express.js, REST APIs
+- **Database:** MongoDB, MySQL, SQLite
+- **Programming:** JavaScript, Java, Python
+- **Tools:** Git, GitHub, Postman, VS Code
 
-- Python
-- Java
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-
-### 🚀 Projects
-
+### Projects
+- Online Assignment Submission & Evaluation System
+- Client Deliverable Review Tracker
+- AI-Based Code Review & Bug Detection System
 - Gourmet Haven – Restaurant Website
-- Web Development Projects
-- Java Programming Projects
 
-### 🌱 Currently Learning
+### Currently Learning
+- Advanced React.js
+- Node.js and Express.js
+- MongoDB
+- Full Stack Application Development
 
-- MERN Stack
-- Machine Learning
-- Deep Learning
-
-### 📫 Connect With Me
-
-- LinkedIn: [My LinkedIn](https://www.linkedin.com/in/maithili-raut-84291734b/)
-- GitHub: [Maithiliraut22](https://github.com/Maithiliraut22)
+### Connect With Me
+- LinkedIn: https://www.linkedin.com/in/maithili-raut-84291734b/
+- GitHub: https://github.com/Maithiliraut22
