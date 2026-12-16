@@ -66,14 +66,6 @@ I am a Computer Science and Engineering student passionate about building practi
 
 [View Repository](https://github.com/Maithiliraut22/client-deliverable-review-tracker)
 
-### 4. Gourmet Haven – Restaurant Website
-**Technologies:** HTML, CSS
-
-- Developed a responsive restaurant website.
-- Presented restaurant menus, prices, opening hours, and location details.
-
-[View Repository](https://github.com/Maithiliraut22/Gourment-Heaven-Restaurent-Website)
-
 ## 🌱 Currently Learning
 
 - Advanced React.js
